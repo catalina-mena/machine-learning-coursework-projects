@@ -1,6 +1,8 @@
 # Machine Learning Coursework
 
-A portfolio of applied machine learning assignments completed for **Machine Learning with Python** in the Minor Amsterdam Data Science and Artificial Intelligence program.
+**Applied machine learning projects by Catalina Mena**
+
+This portfolio presents two end-to-end coursework projects completed for **Machine Learning with Python** in the Minor Amsterdam Data Science and Artificial Intelligence program. The work emphasizes reproducible analysis, responsible model evaluation, and clear interpretation of results.
 
 ## Projects
 
@@ -18,6 +20,13 @@ A portfolio of applied machine learning assignments completed for **Machine Lear
 - k-NN, linear regression, regularization, decision trees, and random forests
 - Model selection, feature importance, and leakage prevention
 - Interpreting model limitations and practical impact
+
+## Reviewing the Portfolio
+
+1. Start with the project summaries in the table above.
+2. Open the linked README for the model choice and measured results.
+3. Review the notebooks for the complete exploratory analysis, code, visualizations, and interpretations.
+4. Use the dependencies below to reproduce the analyses.
 
 ## Environment
 
